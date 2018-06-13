@@ -10,7 +10,7 @@ Shell commands:
 * create project [*project-name]
 * * creates a new folder called project-name
 * * creates a file inside called "index.html"
-* * enters project-name (cd project-name)
+* * enters project-name (add /project-name/ to the file path)
 * * * note: this calls the function enter_project
 * * sets current file to index.html
 * * * note: this calls the function enter_file
@@ -19,7 +19,7 @@ Shell commands:
 * * if a project is specified, enter the project, perform the action, then exit the project
 * * * **generically, calling [project] at the beginning wraps the action with entering and exiting a project**
 * enter project [*project-name]
-* * cd project-name
+* * add /project-name/ to the file path
 * enter file [*file-name]
 * * sets current working file to file-name
 * [filename] add aspect [*aspect-name] [aspect-details]
