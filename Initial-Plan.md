@@ -17,7 +17,7 @@ Shell commands:
 * [project] create file <file-name>
 * * creates a file <file-name> inside the current project
 * * if a project is specified, enter the project, perform the action, then exit the project
-** * * * generically, calling [project] at the beginning wraps the action with entering and exiting a project**
+* * * **generically, calling [project] at the beginning wraps the action with entering and exiting a project**
 * enter project <project-name>
 * * cd project-name
 * enter file <file-name>
